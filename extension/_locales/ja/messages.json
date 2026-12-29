@@ -1,0 +1,24 @@
+{
+  "description": {
+    "message": "YouTube の公式スキップボタンが有効になると自動で押します。広告のミュートも選べます。"
+  },
+  "skipLabel": {
+    "message": "広告を自動スキップ"
+  },
+  "skipHelp": {
+    "message": "スキップボタンが有効になったら一度押します。"
+  },
+  "muteLabel": {
+    "message": "広告をミュート"
+  },
+  "muteHelp": {
+    "message": "広告終了後に元の音声設定に戻します。"
+  },
+  "noButton": { "message": "広告を検出しましたが、スキップボタンが見つかりません。" },
+  "notReady": { "message": "スキップボタンはまだ使用できません。" },
+  "stillVisible": { "message": "クリック後もボタンが表示されています。広告が続く場合は直接押してください。" },
+  "inputFailed": { "message": "ブラウザの入力に失敗しました。ボタンを直接押してください。" },
+  "error": {
+    "message": "設定を処理できません。ポップアップを開き直してください。"
+  }
+}

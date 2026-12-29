@@ -1,0 +1,13 @@
+{
+  "name": "youtube-auto-skip",
+  "version": "0.3.1",
+  "private": true,
+  "scripts": {
+    "browser:install": "playwright install chromium --no-shell",
+    "test": "playwright test --workers=1 --reporter=list",
+    "package": "node scripts/package.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

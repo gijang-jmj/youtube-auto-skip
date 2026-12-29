@@ -1,0 +1,24 @@
+{
+  "description": {
+    "message": "Press the official YouTube skip button when available and optionally mute ads."
+  },
+  "skipLabel": {
+    "message": "Auto-skip ads"
+  },
+  "skipHelp": {
+    "message": "Press Skip once when the button becomes available."
+  },
+  "muteLabel": {
+    "message": "Mute ads"
+  },
+  "muteHelp": {
+    "message": "Restore the previous sound setting after ads."
+  },
+  "noButton": { "message": "Ad detected. No skip button found." },
+  "notReady": { "message": "The skip button is not available yet." },
+  "stillVisible": { "message": "The button is still visible after a click attempt. If the ad continues, click it manually." },
+  "inputFailed": { "message": "Browser input did not complete. Click the button manually." },
+  "error": {
+    "message": "Could not access settings. Reopen the popup."
+  }
+}

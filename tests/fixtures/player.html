@@ -1,0 +1,38 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Local ad fixture</title>
+<div id="movie_player">
+  <video class="html5-main-video"></video>
+  <div class="ytp-ad-position-text"></div>
+  <div class="video-ads">
+    <button class="ytp-skip-ad-button">Skip</button>
+  </div>
+</div>
+<script>
+  const player = document.getElementById('movie_player');
+  const video = player.querySelector('video');
+  const button = player.querySelector('button');
+  const badge = player.querySelector('.ytp-ad-position-text');
+  const clicks = [];
+  let accept = false;
+  const canvas = document.createElement('canvas');
+  const pen = canvas.getContext('2d');
+  function draw() {
+    pen.fillStyle = player.classList.contains('ad-showing') ? '#900' : '#090';
+    pen.fillRect(0, 0, 100, 100);
+    requestAnimationFrame(draw);
+  }
+  draw();
+  video.srcObject = canvas.captureStream(10);
+  video.volume = 0.37;
+  function startAd() { player.classList.add('ad-showing'); }
+  function endAd() { player.classList.remove('ad-showing'); }
+  document.addEventListener('click', event => {
+    clicks.push({ trusted: event.isTrusted, label: event.target.textContent });
+    if (accept) {
+      endAd();
+      video.dataset.segment = 'main';
+      video.play();
+    }
+  });
+</script>

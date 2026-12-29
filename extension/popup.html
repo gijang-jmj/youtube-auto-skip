@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>YouTube Auto Skip</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header><img src="icons/48.png" width="28" height="28" alt="">YouTube Auto Skip</header>
+  <main>
+    <label>
+      <strong id="skipLabel"></strong>
+      <input type="checkbox" role="switch" id="enabled" aria-labelledby="skipLabel" aria-describedby="skipHelp" disabled>
+      <span id="skipHelp"></span>
+      <span id="skipStatus" role="status" hidden></span>
+    </label>
+    <label>
+      <strong id="muteLabel"></strong>
+      <input type="checkbox" role="switch" id="muteAds" aria-labelledby="muteLabel" aria-describedby="muteHelp" disabled>
+      <span id="muteHelp"></span>
+    </label>
+  </main>
+  <p role="alert" hidden></p>
+</body>
+</html>

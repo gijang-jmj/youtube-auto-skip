@@ -1,0 +1,24 @@
+{
+  "description": {
+    "message": "YouTube에서 공식 건너뛰기 버튼을 자동으로 누르고 선택에 따라 광고를 음소거합니다."
+  },
+  "skipLabel": {
+    "message": "광고 자동 건너뛰기"
+  },
+  "skipHelp": {
+    "message": "건너뛰기 버튼이 활성화되면 한 번 눌러요."
+  },
+  "muteLabel": {
+    "message": "광고 음소거"
+  },
+  "muteHelp": {
+    "message": "광고가 끝나면 이전 소리 설정으로 돌아가요."
+  },
+  "noButton": { "message": "광고가 재생 중이지만 건너뛰기 버튼을 찾지 못했어요." },
+  "notReady": { "message": "건너뛰기 버튼이 아직 활성화되지 않았어요." },
+  "stillVisible": { "message": "클릭을 시도했지만 버튼이 계속 보여요. 광고가 이어지면 직접 눌러 주세요." },
+  "inputFailed": { "message": "브라우저 입력을 완료하지 못했어요. 버튼을 직접 눌러 주세요." },
+  "error": {
+    "message": "설정을 처리하지 못했어요. 팝업을 다시 열어 주세요."
+  }
+}
