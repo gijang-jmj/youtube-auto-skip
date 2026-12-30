@@ -2,18 +2,14 @@
 
 데스크톱 Chrome의 `https://www.youtube.com/*`에서 동작하는 Manifest V3 확장 프로그램입니다. 광고 표시 중 공식 건너뛰기 버튼이 보이고 활성화되면 한 번 누릅니다.
 
-## 설치할 버전 선택
+## 릴리즈 다운로드
 
-GitHub에서 소스를 받은 경우 기본판은 `extension` 폴더에서 바로 설치할 수 있습니다. 브라우저 입력판과 설치용 ZIP은 저장소에 포함되지 않습니다. Windows에서 Node.js LTS를 설치하고 프로젝트 루트에서 다음 명령으로 생성하세요.
+[GitHub 릴리즈 v0.3.1](https://github.com/gijang-jmj/youtube-auto-skip/releases/tag/v0.3.1)에서 아래 두 ZIP 중 하나를 내려받으세요. ZIP으로 설치할 때는 Node.js가 필요하지 않습니다.
 
-```cmd
-npm run package
-```
-
-| 버전 | 로컬 폴더 | 설치용 압축 파일 | 권한 |
-|---|---|---|---|
-| 브라우저 입력판 | `dist\browser-input` | `dist\youtube-auto-skip-browser-input-0.3.1.zip` | storage, debugger |
-| 기본판 | `extension` | `dist\youtube-auto-skip-0.3.1.zip` | storage |
+| 버전 | 설치용 ZIP 다운로드 | 권한 |
+|---|---|---|
+| 브라우저 입력판 | [youtube-auto-skip-browser-input-0.3.1.zip](https://github.com/gijang-jmj/youtube-auto-skip/releases/download/v0.3.1/youtube-auto-skip-browser-input-0.3.1.zip) | storage, debugger |
+| 기본판 | [youtube-auto-skip-0.3.1.zip](https://github.com/gijang-jmj/youtube-auto-skip/releases/download/v0.3.1/youtube-auto-skip-0.3.1.zip) | storage |
 
 기본판은 JavaScript 클릭을 사용합니다. 실제 YouTube에서 클릭 이벤트만 전달되고 광고가 계속되는 경우가 확인됐습니다. 브라우저 입력판은 Chrome의 입력 기능으로 공식 버튼을 누릅니다. 임시 Chromium에서 31초 광고를 약 5초에 건너뛰고 본 영상이 재생되는 것을 확인했습니다. 사이트 변경이나 환경에 따라 결과가 달라질 수 있습니다.
 
@@ -21,7 +17,7 @@ Chrome은 [debugger를 선택 권한으로 지원하지 않습니다](https://de
 
 ## Chrome에 설치하기
 
-1. **한 버전만 활성화하세요.** 이전 확장을 끄고 위 표에서 선택한 로컬 폴더를 사용하거나 ZIP을 고정된 폴더에 풉니다. Node.js는 설치에 필요하지 않습니다.
+1. **한 버전만 활성화하세요.** 이전 확장을 끄고 내려받은 ZIP을 계속 사용할 폴더에 풉니다.
 2. Chrome에서 `chrome://extensions`를 열고 개발자 모드를 켭니다.
 3. **압축해제된 확장 프로그램을 로드합니다**를 선택하고 `manifest.json`이 바로 보이는 폴더를 지정합니다. 설치 후 이 폴더를 유지합니다.
 4. 열려 있던 YouTube 탭을 새로고침합니다. 브라우저 입력판은 확장 목록에 **YouTube Auto Skip (Browser Input)**으로 표시됩니다. 설치 폴더가 바뀌면 별개 확장으로 취급되므로 설정도 다시 확인합니다.
@@ -50,7 +46,9 @@ Chrome은 [debugger를 선택 권한으로 지원하지 않습니다](https://de
 
 ## 개발 및 패키징 (Windows CMD)
 
-Git과 Node.js LTS를 설치하고 저장소를 내려받은 폴더에서 실행합니다.
+소스에서 기본판을 설치하려면 `extension` 폴더를 바로 로드하세요. 브라우저 입력판 폴더(`dist\browser-input`)와 두 버전의 설치용 ZIP은 프로젝트 루트에서 `npm run package`를 실행하면 `dist`에 생성됩니다.
+
+개발과 테스트를 위해 Git과 Node.js LTS를 설치하고 저장소를 내려받은 폴더에서 실행합니다.
 
 ```cmd
 npm ci
